@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Get Help</title>
+</head>
+<body>
+<p>
+<a href="index.html">Home</a> |
+<a href="steps.html">Registration Steps</a> |
+<a href="places.html">Campus Places</a> |
+<a href="timetable.html">Orientation Timetable</a> |
+<a href="help.html">Get Help</a>
+</p>
+<hr>
+<h1>Get Help</h1>
+<p>Fill in this form and the orientation team will get back to you.</p>
+
+<form action="#" method="post">
+<p>
+<label for="name">Full Name:</label><br>
+<input type="text" id="name" name="name" required>
+</p>
+
+<p>
+<label for="regno">Admission Number:</label><br>
+<input type="text" id="regno" name="regno">
+</p>
+
+<p>
+<label for="email">Email:</label><br>
+<input type="email" id="email" name="email" required>
+</p>
+
+<p>
+<label for="course">Course:</label><br>
+<select id="course" name="course">
+<option>Computer Science</option>
+<option>Information Technology</option>
+<option>Engineering</option>
+<option>Other</option>
+</select>
+</p>
+
+<p>
+Type of help needed:<br>
+<input type="radio" id="reg" name="help" value="registration">
+<label for="reg">Registration</label><br>
+<input type="radio" id="dir" name="help" value="directions">
+<label for="dir">Directions</label><br>
+<input type="radio" id="acc" name="help" value="accommodation">
+<label for="acc">Accommodation</label>
+</p>
+
+<p>
+Are you:<br>
+<input type="checkbox" id="first" name="first" value="yes">
+<label for="first">A first-year student</label><br>
+<input type="checkbox" id="disab" name="disab" value="yes">
+<label for="disab">Needing special assistance</label>
+</p>
+
+<p>
+<label for="msg">Your Question:</label><br>
+<textarea id="msg" name="msg" rows="5" cols="30"></textarea>
+</p>
+
+<p>
+<input type="submit" value="Send">
+<input type="reset" value="Clear">
+</p>
+</form>
+
+<h2>Other Ways to Reach Us</h2>
+<ul>
+<li>Email: <a href="mailto:orientation@example.com">orientation@example.com</a></li>
+<li>Visit: <a href="places.html">Admissions Office</a></li>
+</ul>
+</body>
+</html>
